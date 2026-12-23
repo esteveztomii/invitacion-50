@@ -1,0 +1,143 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Shhh… Itati cumple 50</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--oro:#a67c1e;--claro:#d9bc6a;--blanco:#fffefb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--blanco);color:#4a4030;font:1.3rem/1.55 'Cormorant Garamond',Georgia,serif;text-align:center;overflow-x:hidden}
+body.cerrado{overflow:hidden;height:100vh}
+h1,h2{font-family:'Pinyon Script',cursive;font-weight:400;color:var(--oro);line-height:1.2}
+h1{font-size:3.4rem}h2{font-size:2.6rem;margin-bottom:14px}
+#portada{position:fixed;inset:0;z-index:5;background:var(--blanco);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;transition:opacity .8s,visibility .8s}
+#portada.fuera{opacity:0;visibility:hidden}
+#sobre{position:relative;width:min(88vw,380px);aspect-ratio:569/388;border:0;background:none;cursor:pointer;margin-top:140px;perspective:1000px;filter:drop-shadow(0 14px 18px #0002);animation:late 2.8s ease-in-out infinite}
+#sobre>*{position:absolute;display:block}
+.fondo{inset:0;background:#e6d5b4}
+.capa{inset:0;width:100%;height:100%}
+.bolsillo{z-index:3}.solapa{z-index:4;transform-origin:top;transition:transform .8s .25s,z-index 0s .65s}
+.sello{z-index:5;transition:opacity .4s,transform .4s;transform-origin:50% 58%}
+.aro{width:24%;aspect-ratio:1;left:38%;top:47%;border-radius:50%;border:2px solid var(--oro);z-index:6;animation:onda 1.8s ease-out infinite}
+.aro+.aro{animation-delay:.9s}
+@keyframes onda{from{transform:scale(.6);opacity:1}to{transform:scale(1.9);opacity:0}}
+@keyframes late{8%{transform:rotate(-2deg) scale(1.03)}16%{transform:rotate(2deg)}24%{transform:none}}
+.sale{z-index:2;width:29%;left:35.5%;top:20%;background:#fff;padding:4px;box-shadow:0 3px 8px #0004;opacity:0;transition:transform 1s cubic-bezier(.2,1.3,.4,1),opacity .3s}
+.sale img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.sale.centro{width:44%;left:28%}.sale.centro img{aspect-ratio:1}
+.estrella{z-index:2;font-size:2.2rem;color:var(--claro);left:45%;top:30%;opacity:0;transition:transform 1s,opacity .5s}
+.abierto{animation:none!important}.abierto .solapa{transform:rotateX(180deg);z-index:1}
+.abierto .sello{opacity:0;transform:scale(1.5)}#sobre#sobre.abierto .aro{display:none}
+.abierto .sale,.abierto .estrella{opacity:1;transform:translate(var(--x),var(--y)) rotate(var(--g));transition-delay:var(--d)}
+section{max-width:520px;margin:auto;padding:46px 22px}
+.hero{padding-top:70px}
+.num{font-size:9rem;line-height:1;color:var(--oro)}
+.album{position:relative;height:min(96vw,420px);margin:0 -22px;perspective:900px;touch-action:pan-y;cursor:grab;user-select:none}
+.pag{position:absolute;top:0;left:50%;width:min(68vw,290px);height:100%;margin-left:calc(min(68vw,290px)/-2);border-radius:14px;border:1px solid #d8c89c;background:linear-gradient(90deg,#0000 47%,#0000001c 50%,#0000 53%),repeating-linear-gradient(#fdf8ea 0 27px,#eadfc0 28px);box-shadow:0 10px 22px #0003;padding:34px 14px 24px;display:flex;flex-direction:column;transition:transform .5s,opacity .5s}
+.pag figure{flex:1;min-height:0;position:relative;background:#fff;padding:8px;box-shadow:0 3px 9px #0003;transform:rotate(var(--g))}
+.pag img{width:100%;height:100%;object-fit:contain;pointer-events:none}
+.pag figure::before{content:"";position:absolute;width:90px;height:26px;top:-14px;left:calc(50% - 45px);background:#d9bc6a99;transform:rotate(-4deg)}
+.pag p{font:1.8rem/2 'Pinyon Script',cursive;color:var(--oro)}
+.pag i{position:absolute;right:12px;top:6px;font-style:normal;color:var(--oro);font-size:1.6rem}
+.ctrl{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:28px}
+.ctrl button{width:52px;height:52px;font-size:1.8rem}
+a.btn,button.btn,.ctrl button{border:1px solid var(--oro);border-radius:40px;background:var(--oro);color:#fff;cursor:pointer;font-family:inherit}
+a.btn,button.btn{display:inline-block;margin-top:18px;padding:13px 30px;font-size:1.2rem;font-weight:600;text-decoration:none}
+.dato{font-size:1.7rem;font-weight:600}
+.caja{border:1px solid var(--claro);border-radius:200px 200px 0 0;padding:60px 20px 30px}
+form{text-align:left;display:grid;gap:16px}
+input[type=text],input[type=number]{width:100%;padding:12px 4px;border:0;border-bottom:1px solid var(--oro);background:transparent;font:inherit}
+fieldset{border:0;display:flex;gap:24px;justify-content:center}input[type=radio]{accent-color:var(--oro)}
+form .btn{justify-self:center}
+.r{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s}.r.ver{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body class="cerrado">
+<div id="portada">
+<p><i>Shhh… es una sorpresa</i></p>
+<button id="sobre" aria-label="Abrir la invitación"><span class="fondo"></span>
+<img class="capa bolsillo" src="sobre/bolsillo.png" alt=""><img class="capa solapa" src="sobre/solapa.png" alt=""><img class="capa sello" src="sobre/sello.png" alt="">
+<span class="aro"></span><span class="aro"></span>
+<span class="sale" style="--x:-95%;--y:-85%;--g:-14deg;--d:.8s"><img src="fotos/1.jpg" alt=""></span>
+<span class="sale" style="--x:95%;--y:-85%;--g:13deg;--d:1s"><img src="fotos/2.jpg" alt=""></span>
+<span class="sale" style="--x:-50%;--y:-108%;--g:-6deg;--d:1.2s"><img src="fotos/3.jpg" alt=""></span>
+<span class="sale" style="--x:50%;--y:-112%;--g:7deg;--d:1.4s"><img src="fotos/4.jpg" alt=""></span>
+<span class="sale centro" style="--x:0%;--y:-90%;--g:0deg;--d:1.6s"><img id="rota" src="fotos/5.jpg" alt=""></span>
+<span class="estrella" style="--x:-330%;--y:-330%;--g:-20deg;--d:1.5s">✦</span><span class="estrella" style="--x:300%;--y:-370%;--g:20deg;--d:1.8s">✦</span>
+</button>
+</div>
+
+<section class="hero r"><p>Vení a festejar que</p><h1>Itati cumple</h1><div class="num">50</div></section>
+
+<section class="r"><div class="caja"><h2>Cuándo y dónde</h2>
+<p class="dato">Sábado 26 de diciembre</p><p class="dato">De 10 a 19 h</p><p>Valentín Vergara 4185</p>
+<a class="btn" href="https://maps.app.goo.gl/ySuUrYYpucEVsdaW7" target="_blank" rel="noopener">Ver cómo llegar</a></div></section>
+
+<section class="r"><h2>El álbum de Itati</h2>
+<div class="album" id="album"></div>
+<div class="ctrl"><button id="ant" aria-label="Foto anterior">‹</button><span id="cuenta"></span><button id="sig" aria-label="Foto siguiente">›</button></div></section>
+
+<section class="r"><h2>La parrilla nos espera</h2><p>Traé algo para tirar a la parrilla y lo que quieras tomar.</p></section>
+<section class="r"><h2>Y la pile también</h2><p>No te olvides la malla y la toalla.</p></section>
+
+<section class="r"><h2>¿Venís?</h2>
+<form id="form">
+<label>Tu nombre<input type="text" id="nombre" required></label>
+<fieldset><label><input type="radio" name="va" value="si" checked> Asisto</label><label><input type="radio" name="va" value="no"> No asisto</label></fieldset>
+<label id="cuantosL">¿Cuántos son? (contándote)<input type="number" id="cuantos" min="1" max="20" value="1" required></label>
+<button class="btn">Confirmar por WhatsApp</button>
+</form></section>
+
+<script>
+const $ = id => document.getElementById(id);
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("ver"); io.unobserve(e.target); }
+}), {threshold: .1});
+function entrar() {
+  $("portada").classList.add("fuera"); document.body.classList.remove("cerrado"); scrollTo(0, 0);
+  document.querySelectorAll(".r").forEach(el => io.observe(el));
+}
+const N = 15;
+$("sobre").onclick = () => {
+  $("sobre").classList.add("abierto"); $("sobre").disabled = true;
+  setTimeout(() => { entrar(); }, 4000);
+};
+const album = $("album");
+const pags = Array.from({length: N}, (_, i) => {
+  const d = document.createElement("div"); d.className = "pag";
+  d.style.setProperty("--g", (i % 2 ? 2 : -2) + "deg");
+  d.innerHTML = `<i>${["✦","♡","✿"][i%3]}</i><figure><img src="fotos/${i+1}.jpg" alt="Foto ${i+1}"></figure>`;
+  album.append(d); return d;
+});
+let actual = 0, x0 = null;
+function acomodar() {
+  pags.forEach((p, i) => {
+    const n = i - actual, a = Math.abs(n), s = Math.sign(n);
+    p.style.zIndex = N - a; p.style.opacity = a < 6 ? 1 : 0;
+    p.style.transform = n ? `translateX(${s*(30+a*7)}%) rotateY(${-s*35}deg) scale(${.86-a*.025})` : "none";
+  });
+  $("cuenta").textContent = `${actual+1} de ${N}`;
+}
+const ir = n => { actual = Math.max(0, Math.min(N-1, actual+n)); acomodar(); };
+$("sig").onclick = () => ir(1); $("ant").onclick = () => ir(-1);
+album.onpointerdown = e => { x0 = e.clientX; album.setPointerCapture(e.pointerId); };
+album.onpointerup = e => {
+  if (x0 === null) return;
+  const dx = e.clientX - x0, r = album.getBoundingClientRect(); x0 = null;
+  if (Math.abs(dx) > 35) ir(-Math.sign(dx) * Math.max(1, Math.round(Math.abs(dx)/90)));
+  else if (e.clientX > r.left + r.width*.75) ir(1);
+  else if (e.clientX < r.left + r.width*.25) ir(-1);
+};
+album.onpointercancel = () => x0 = null;
+acomodar();
+const form = $("form");
+form.addEventListener("change", () => {
+  const no = form.va.value === "no";
+  $("cuantosL").hidden = no; $("cuantos").disabled = no;
+});
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const msg = form.va.value === "si"
+    ? `¡Hola! Soy ${$("nombre").value}. Asisto al cumple de Itati. Somos ${$("cuantos").value}.`
+    : `¡Hola! Soy ${$("nombre").value}. No voy a poder asistir al cumple de Itati.`;
+  location.href = `https://wa.me/5491135641671?text=${encodeURIComponent(msg)}`;
+});
+</script></body></html>
